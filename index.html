@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>DIRGE 2024 · Dashboard Empresarial | INE Paraguay</title>
+  <title>DIRGE 2025 · Dashboard Empresarial | INE Paraguay</title>
   <!-- Google Fonts + Font Awesome 6 (free icons) -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  
   <style>
     * {
       margin: 0;
@@ -462,7 +462,29 @@
       .kpi-grid { grid-template-columns: 1fr; }
       .dep-header, .dep-row { grid-template-columns: 1fr 0.8fr 0.8fr; gap: 8px; }
     }
-  </style>
+  
+.kpi-footer{color:#006f66;font-size:.84rem}.chart-card,.logo-area,.title-group{min-width:0}
+.logo-icon{flex-shrink:0}.legend-number{white-space:nowrap;font-size:.9rem}
+.donut-flex{justify-content:center;margin-top:32px}.legend-custom{min-width:230px}
+.strip{display:flex;gap:14px 32px;flex-wrap:wrap;padding:18px 22px;background:#e6eef8;border-radius:16px;color:#163e6b;font-size:.93rem}
+.strip span{display:flex;gap:9px}.strip b{font-variant-numeric:tabular-nums}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 15px}
+button{border:1px solid #ccdbea;background:white;padding:10px 14px;border-radius:20px;color:#123b6e;cursor:pointer;font-weight:bold}
+button[aria-pressed=true]{background:#123b6e;color:white}button:hover{border-color:teal}
+#csv{margin-left:auto;color:#006b60}
+.cruce-table :is(td,th):not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cruce-table :is(td,th):first-child{min-width:135px;max-width:340px;position:sticky;left:0;background:white}
+.cruce-table th:first-child{background:#f1f5f9}
+.cruce-table td:nth-child(2){font-weight:700;color:#0b2b5e}
+.cruce-table tr:hover td{background:#eef8f7}
+.cruce-table tfoot td{background:#e6eef8!important;font-weight:bold}
+.notes{font-size:.9rem;line-height:1.6;color:#445976;margin:24px 0}
+.notes p{margin:10px 0}summary{cursor:pointer;color:#123b6e;font-weight:bold}
+[hidden]{display:none!important}
+@media(max-width:1050px){.charts-two-columns,.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.charts-two-columns{grid-template-columns:1fr}}
+@media(max-width:600px){.dashboard-container{padding:12px}.chart-card,.kpi-card,.ine-header{padding:14px}.kpi-value{font-size:1.65rem}.kpi-label,.kpi-footer{font-size:.73rem}.kpi-grid{gap:8px}.logo-icon{display:none}.title-group h1{font-size:1.2rem}.legend-item-custom{gap:6px}.legend-number{font-size:.8rem}.legend-custom{min-width:100%}.section-header h2{font-size:1.2rem}.cruce-table :is(td,th):first-child{min-width:115px;max-width:125px}#csv{margin-left:0}}
+@media print{.controls{display:none}.responsive-table[hidden]{display:block!important}.responsive-table{overflow:visible}.cruce-table{font-size:8pt}.cruce-table :is(td,th){padding:5px}.chart-card{box-shadow:none}tr{break-inside:avoid}}
+</style>
 </head>
 <body>
 
@@ -471,211 +493,32 @@
   <!-- HEADER con logo y colores institucionales (inspirado en imagen) -->
   <div class="ine-header">
     <div class="logo-area">
-      <div class="logo-icon">
-        <i class="fas fa-chart-line"></i>
+      <div class="logo-icon" style="color:white"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M6 29V18M16 29V11M26 29V4" stroke="white" stroke-width="6"/></svg>
+        
       </div>
       <div class="title-group">
         <h1>Directorio General de Empresas y Establecimientos</h1>
-        <p><i class="fas fa-map-marker-alt" style="color:#009F8B;"></i> Paraguay · Instituto Nacional de Estadística · DIRGE 2024</p>
+        <p> Paraguay · Instituto Nacional de Estadística · DIRGE 2025</p>
       </div>
     </div>
     <div class="badge-year">
-      <i class="fas fa-calendar-alt"></i> Año base 2023 | Publicación 2024
+       Referencia 2024 · Edición 2025
     </div>
   </div>
 
-  <!-- KPIs modernos -->
-  <div class="kpi-grid">
-    <div class="kpi-card">
-      <div class="kpi-icon-bg"><i class="fas fa-building"></i></div>
-      <div class="kpi-value">241.304</div>
-      <div class="kpi-label">Total de empresas</div>
-      <div class="kpi-footer"><i class="fas fa-chart-simple"></i> Cobertura nacional</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-icon-bg"><i class="fas fa-store"></i></div>
-      <div class="kpi-value">78,9%</div>
-      <div class="kpi-label">Microempresas</div>
-      <div class="kpi-footer"><i class="fas fa-charging-station"></i> 190.372 unidades</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-icon-bg"><i class="fas fa-chart-pie"></i></div>
-      <div class="kpi-value">47,8%</div>
-      <div class="kpi-label">Sector Comercio</div>
-      <div class="kpi-footer"><i class="fas fa-truck"></i> 115.366 empresas</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-icon-bg"><i class="fas fa-city"></i></div>
-      <div class="kpi-value">53%</div>
-      <div class="kpi-label">Asunción + Central</div>
-      <div class="kpi-footer"><i class="fas fa-chart-line"></i> 127.821 empresas</div>
-    </div>
-  </div>
-
-  <!-- SECCIÓN: SECTORES Y TAMAÑO (Gráficos principales) -->
-  <div class="section-header">
-    <i class="fas fa-chart-simple"></i>
-    <h2>Estructura empresarial</h2>
-  </div>
-
-  <div class="charts-two-columns">
-    <!-- Donut / Sector económico -->
-    <div class="chart-card">
-      <div class="chart-title"><i class="fas fa-chart-pie" style="color:#009F8B;"></i> Actividad económica principal</div>
-      <div class="chart-sub">Composición según declaración de las empresas</div>
-      <div class="donut-flex">
-        <svg width="130" height="130" viewBox="0 0 130 130" style="flex-shrink:0;">
-          <circle cx="65" cy="65" r="50" fill="none" stroke="#E9EEF5" stroke-width="16"/>
-          <circle cx="65" cy="65" r="50" fill="none" stroke="#1E4A7A" stroke-width="16" stroke-dasharray="150.8 164.6" stroke-dashoffset="39.3" />
-          <circle cx="65" cy="65" r="50" fill="none" stroke="#009F8B" stroke-width="16" stroke-dasharray="117.3 198.1" stroke-dashoffset="-111.5"/>
-          <circle cx="65" cy="65" r="50" fill="none" stroke="#E5A13E" stroke-width="16" stroke-dasharray="47.1 268.3" stroke-dashoffset="-228.8"/>
-          <text x="65" y="63" text-anchor="middle" fill="#0B2B5E" font-weight="800" font-size="16">241K</text>
-          <text x="65" y="80" text-anchor="middle" fill="#5A6E85" font-size="9">empresas</text>
-        </svg>
-        <div class="legend-custom">
-          <div class="legend-item-custom"><div class="color-badge" style="background:#1E4A7A;"></div><span class="legend-text">Comercio</span><span class="legend-number">115.366 (47,8%)</span></div>
-          <div class="legend-item-custom"><div class="color-badge" style="background:#009F8B;"></div><span class="legend-text">Servicios</span><span class="legend-number">89.741 (37,2%)</span></div>
-          <div class="legend-item-custom"><div class="color-badge" style="background:#E5A13E;"></div><span class="legend-text">Industria</span><span class="legend-number">36.197 (15,0%)</span></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tamaño de empresa (barras) -->
-    <div class="chart-card">
-      <div class="chart-title"><i class="fas fa-chart-column"></i> Clasificación por tamaño</div>
-      <div class="chart-sub">Micro, pequeña, mediana, grande y no reportado</div>
-      <div class="size-bar-list">
-        <div class="size-item"><div class="size-label"><span><i class="fas fa-seedling"></i> Micro</span><span>190.372 (78,9%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:78.9%; background: #0B2B5E;"></div></div></div>
-        <div class="size-item"><div class="size-label"><span><i class="fas fa-chart-line"></i> Pequeña</span><span>18.697 (7,7%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:7.7%; background: #1E4A7A;"></div></div></div>
-        <div class="size-item"><div class="size-label"><span><i class="fas fa-chart-line"></i> Mediana</span><span>4.506 (1,9%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:1.9%; background: #009F8B;"></div></div></div>
-        <div class="size-item"><div class="size-label"><span><i class="fas fa-chart-line"></i> Grande</span><span>3.426 (1,4%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:1.4%; background: #E5A13E;"></div></div></div>
-        <div class="size-item"><div class="size-label"><span><i class="fas fa-question-circle"></i> No reportado</span><span>24.303 (10,1%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:10.1%; background: #94A3B8;"></div></div></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TABLA DEPARTAMENTOS con estilo moderno (Top 10) -->
-  <div class="section-header">
-    <i class="fas fa-map-marked-alt"></i>
-    <h2>Presencia territorial por departamento</h2>
-  </div>
-  <div class="departments-grid">
-    <div class="dep-header">
-      <span>Departamento</span>
-      <span>Empresas</span>
-      <span>% del total</span>
-    </div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-building" style="color:#009F8B;"></i> Central</div><div class="dep-count">76.997</div><div class="dep-percent">31,9%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-landmark"></i> Asunción</div><div class="dep-count">50.824</div><div class="dep-percent">21,1%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-tree"></i> Alto Paraná</div><div class="dep-count">33.194</div><div class="dep-percent">13,8%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-water"></i> Itapúa</div><div class="dep-count">17.532</div><div class="dep-percent">7,3%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-mountain"></i> Caaguazú</div><div class="dep-count">11.815</div><div class="dep-percent">4,9%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-leaf"></i> Canindeyú</div><div class="dep-count">5.618</div><div class="dep-percent">2,3%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-gem"></i> Amambay</div><div class="dep-count">5.298</div><div class="dep-percent">2,2%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-church"></i> Cordillera</div><div class="dep-count">6.666</div><div class="dep-percent">2,8%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-tractor"></i> San Pedro</div><div class="dep-count">6.311</div><div class="dep-percent">2,6%</div></div>
-    <div class="dep-row"><div class="dep-name"><i class="fas fa-apple-alt"></i> Guairá</div><div class="dep-count">4.895</div><div class="dep-percent">2,0%</div></div>
-  </div>
-
-  <!-- CRUCE SECTOR ECONÓMICO vs TAMAÑO (tabla destacada) + cruce territorial breve -->
-  <div class="section-header">
-    <i class="fas fa-table-list"></i>
-    <h2>Análisis cruzado: sector económico · tamaño · región</h2>
-  </div>
-  <div class="charts-two-columns" style="margin-bottom: 20px;">
-    <div class="chart-card">
-      <div class="chart-title"><i class="fas fa-chart-simple"></i> Sector vs Tamaño (empresas)</div>
-      <div class="responsive-table">
-        <table class="cruce-table">
-          <thead><tr><th>Sector</th><th>Micro</th><th>Pequeña</th><th>Mediana</th><th>Grande</th><th>Total</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Industria</strong></td><td>27.675</td><td>3.142</td><td>716</td><td>690</td><td><strong>36.197</strong></td></tr>
-            <tr><td><strong>Comercio</strong></td><td class="highlight-cell">90.845</td><td>8.808</td><td>2.226</td><td>1.477</td><td><strong>115.366</strong></td></tr>
-            <tr><td><strong>Servicios</strong></td><td>71.852</td><td>6.747</td><td>1.564</td><td>1.259</td><td><strong>89.741</strong></td></tr>
-            <tr style="background:#F8FAFE;"><td><strong>Total</strong></td><td>190.372</td><td>18.697</td><td>4.506</td><td>3.426</td><td><strong>241.304</strong></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="chart-sub" style="margin-top: 16px;"><i class="fas fa-chart-line"></i> El comercio concentra la mayor cantidad de microempresas (90.845) — 47,7% del total de micro.</div>
-    </div>
-
-    <div class="chart-card">
-      <div class="chart-title"><i class="fas fa-city"></i> Top departamentos por sector</div>
-      <div class="responsive-table">
-        <table class="cruce-table">
-          <thead><tr><th>Departamento</th><th>Industria</th><th>Comercio</th><th>Servicios</th><th>Total</th></tr></thead>
-          <tbody>
-            <tr><td><strong>Central</strong></td><td>13.958</td><td class="highlight-cell">36.175</td><td>26.864</td><td>76.997</td></tr>
-            <tr><td><strong>Asunción</strong></td><td>5.913</td><td>18.725</td><td class="highlight-cell">26.186</td><td>50.824</td></tr>
-            <tr><td><strong>Alto Paraná</strong></td><td>4.331</td><td class="highlight-cell">17.735</td><td>11.128</td><td>33.194</td></tr>
-            <tr><td><strong>Itapúa</strong></td><td>2.724</td><td>8.775</td><td>6.033</td><td>17.532</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="chart-sub">Asunción lidera en empresas de servicios (26.186) mientras que Central y Alto Paraná destacan en comercio.</div>
-    </div>
-  </div>
-
-  <!-- SECCIONES DE ACTIVIDAD ECONÓMICA (CIIU) -->
-  <div class="section-header">
-    <i class="fas fa-bars-progress"></i>
-    <h2>Secciones de actividad económica (CIIU Rev.4)</h2>
-  </div>
-  <div class="chart-card" style="margin-bottom: 32px;">
-    <div class="actividades-wrapper">
-      <div class="act-item"><div class="act-letter">G</div><div class="act-name">Comercio y reparación vehículos</div><div class="act-number">115.366</div><div class="micro-bar"><div class="micro-fill" style="width:100%"></div></div></div>
-      <div class="act-item"><div class="act-letter">M</div><div class="act-name">Act. profesionales, científicas</div><div class="act-number">17.678</div><div class="micro-bar"><div class="micro-fill" style="width:15.3%"></div></div></div>
-      <div class="act-item"><div class="act-letter">C</div><div class="act-name">Industrias manufactureras</div><div class="act-number">23.552</div><div class="micro-bar"><div class="micro-fill" style="width:20.4%"></div></div></div>
-      <div class="act-item"><div class="act-letter">S</div><div class="act-name">Otras actividades de servicios</div><div class="act-number">13.802</div><div class="micro-bar"><div class="micro-fill" style="width:12%"></div></div></div>
-      <div class="act-item"><div class="act-letter">L</div><div class="act-name">Actividades inmobiliarias</div><div class="act-number">9.663</div><div class="micro-bar"><div class="micro-fill" style="width:8.4%"></div></div></div>
-      <div class="act-item"><div class="act-letter">I</div><div class="act-name">Alojamiento y comidas</div><div class="act-number">12.436</div><div class="micro-bar"><div class="micro-fill" style="width:10.8%"></div></div></div>
-      <div class="act-item"><div class="act-letter">F</div><div class="act-name">Construcción</div><div class="act-number">12.335</div><div class="micro-bar"><div class="micro-fill" style="width:10.7%"></div></div></div>
-      <div class="act-item"><div class="act-letter">H</div><div class="act-name">Transporte y almacenamiento</div><div class="act-number">11.730</div><div class="micro-bar"><div class="micro-fill" style="width:10.2%"></div></div></div>
-      <div class="act-item"><div class="act-letter">Q</div><div class="act-name">Salud humana</div><div class="act-number">5.613</div><div class="micro-bar"><div class="micro-fill" style="width:4.9%"></div></div></div>
-      <div class="act-item"><div class="act-letter">N</div><div class="act-name">Act. administrativas y apoyo</div><div class="act-number">5.814</div><div class="micro-bar"><div class="micro-fill" style="width:5%"></div></div></div>
-      <div class="act-item"><div class="act-letter">K</div><div class="act-name">Financieras y seguros</div><div class="act-number">2.219</div><div class="micro-bar"><div class="micro-fill" style="width:1.9%"></div></div></div>
-      <div class="act-item"><div class="act-letter">P</div><div class="act-name">Enseñanza</div><div class="act-number">2.384</div><div class="micro-bar"><div class="micro-fill" style="width:2%"></div></div></div>
-    </div>
-  </div>
-
-  <!-- PIE DE PÁGINA INSTITUCIONAL con información DIRGE -->
-  <footer>
-    <div class="footer-col">
-      <i class="fas fa-database"></i> <strong>DIRGE 2024</strong><br>
-      <span style="font-size:0.75rem; color:var(--text-muted);">Directorio General de Empresas y Establecimientos. Cobertura: Industria, Comercio y Servicios a nivel nacional. Año base 2023, publicado por el INE Paraguay.</span>
-    </div>
-    <div class="footer-col">
-      <i class="fas fa-chalkboard-user"></i> <strong>Metodología</strong><br>
-      <span style="font-size:0.75rem;">Actualización mediante contacto telefónico y visitas en campo. Clasificación CIIU Rev.4, tamaños según MIPYME. Datos sujetos a secreto estadístico (Ley 6.670).</span>
-    </div>
-    <div class="footer-col">
-      <i class="fas fa-chart-line"></i> <strong>Fuente oficial</strong><br>
-      <span style="font-size:0.75rem;">Instituto Nacional de Estadística (INE) · Paraguay. El dashboard presenta indicadores resumidos del DIRGE 2024. Total de empresas: 241.304.</span>
-    </div>
-  </footer>
-</div>
-
+  <div class="kpi-grid"><div class="kpi-card"><div class="kpi-value">497.675</div><div class="kpi-label">Empresas activas</div><div class="kpi-footer">Con RUC en Paraguay</div></div><div class="kpi-card"><div class="kpi-value">75,8%</div><div class="kpi-label">Microempresas</div><div class="kpi-footer">377.020 empresas</div></div><div class="kpi-card"><div class="kpi-value">46,2%</div><div class="kpi-label">Sector servicios</div><div class="kpi-footer">230.117 empresas</div></div><div class="kpi-card"><div class="kpi-value">55,0%</div><div class="kpi-label">Asunción + Central</div><div class="kpi-footer">273.580 empresas</div></div></div><div class="strip"><span>Total del directorio <b>664.186</b></span><span>Excluidas <b>166.511</b></span><span>Activas <b>497.675</b></span><span>Permanencias <b>427.544</b></span><span>Altas <b>70.131</b></span></div>
+<div class="section-header"><h2>Estructura empresarial</h2></div>
+<div class="charts-two-columns"><div class="chart-card"><div class="chart-title">Sector económico</div><div class="chart-sub">Participación en el total de empresas activas</div><div class="donut-flex"><svg width="170" height="170" viewBox="0 0 130 130" aria-hidden="true"><circle cx="65" cy="65" r="50" transform="rotate(-90 65 65)" fill="none" stroke="#009F8B" stroke-width="16" pathLength="100" stroke-dasharray="46.23840859998995 53.76159140001005" stroke-dashoffset="0"/><circle cx="65" cy="65" r="50" transform="rotate(-90 65 65)" fill="none" stroke="#1E4A7A" stroke-width="16" pathLength="100" stroke-dasharray="40.70628422163058 59.29371577836942" stroke-dashoffset="-46.23840859998995"/><circle cx="65" cy="65" r="50" transform="rotate(-90 65 65)" fill="none" stroke="#E5A13E" stroke-width="16" pathLength="100" stroke-dasharray="13.055307178379465 86.94469282162054" stroke-dashoffset="-86.94469282162054"/><text x="65" y="63" text-anchor="middle" font-size="15" font-weight="800" fill="#0b2b5e">497.675</text><text x="65" y="79" text-anchor="middle" font-size="9">empresas</text></svg><div class="legend-custom"><div class="legend-item-custom"><div class="color-badge" style="background:#009F8B"></div><span class="legend-text">Servicios</span><span class="legend-number">230.117 (46,2%)</span></div><div class="legend-item-custom"><div class="color-badge" style="background:#1E4A7A"></div><span class="legend-text">Comercio</span><span class="legend-number">202.585 (40,7%)</span></div><div class="legend-item-custom"><div class="color-badge" style="background:#E5A13E"></div><span class="legend-text">Industria</span><span class="legend-number">64.973 (13,1%)</span></div></div></div></div><div class="chart-card"><div class="chart-title">Tamaño de empresa</div><div class="chart-sub">Según ingresos anuales o personal ocupado</div><div class="size-bar-list"><div class="size-item"><div class="size-label"><span>Micro</span><span>377.020 (75,8%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:75.75626663987542%;background:#0B2B5E"></div></div></div><div class="size-item"><div class="size-label"><span>Pequeña</span><span>34.282 (6,9%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:6.888431205103732%;background:#1E4A7A"></div></div></div><div class="size-item"><div class="size-label"><span>Mediana</span><span>8.807 (1,8%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:1.7696287737981615%;background:#009F8B"></div></div></div><div class="size-item"><div class="size-label"><span>Grande</span><span>7.714 (1,6%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:1.5500075350379263%;background:#E5A13E"></div></div></div><div class="size-item"><div class="size-label"><span>No reportado</span><span>69.852 (14,0%)</span></div><div class="bar-bg"><div class="bar-fill-custom" style="width:14.03566584618476%;background:#94A3B8"></div></div></div></div></div></div><div class="section-header"><h2>Empresas activas por tamaño</h2></div><div class="chart-card"><div class="controls"><button aria-pressed="true" onclick="showTable(0)">Departamento</button><button aria-pressed="false" onclick="showTable(1)">Sector económico</button><button aria-pressed="false" onclick="showTable(2)">Sección económica</button><button id="csv">Descargar CSV ↓</button></div><div class="chart-sub">El porcentaje corresponde al total nacional. Las barras comparan cada fila con la de mayor cantidad de empresas.</div><div class="responsive-table" ><table class="cruce-table"><thead><tr><th>Departamento</th><th>Total</th><th>% del país</th><th>Micro</th><th>Pequeña</th><th>Mediana</th><th>Grande</th><th>No reportado</th></tr></thead><tbody><tr><td>Central</td><td style="background-image:linear-gradient(to right,#d2efeb 100.0%,transparent 0)">167.758</td><td>33,7%</td><td>129.824</td><td>8.440</td><td>1.992</td><td>1.648</td><td>25.854</td></tr><tr><td>Asunción</td><td style="background-image:linear-gradient(to right,#d2efeb 63.08015117013794%,transparent 0)">105.822</td><td>21,3%</td><td>75.599</td><td>7.916</td><td>2.515</td><td>2.887</td><td>16.905</td></tr><tr><td>Alto Paraná</td><td style="background-image:linear-gradient(to right,#d2efeb 38.91856126086386%,transparent 0)">65.289</td><td>13,1%</td><td>48.382</td><td>5.580</td><td>1.563</td><td>1.321</td><td>8.443</td></tr><tr><td>Itapúa</td><td style="background-image:linear-gradient(to right,#d2efeb 19.45719429177744%,transparent 0)">32.641</td><td>6,6%</td><td>25.683</td><td>2.367</td><td>555</td><td>388</td><td>3.648</td></tr><tr><td>Caaguazú</td><td style="background-image:linear-gradient(to right,#d2efeb 14.041059144720371%,transparent 0)">23.555</td><td>4,7%</td><td>18.106</td><td>2.202</td><td>464</td><td>305</td><td>2.478</td></tr><tr><td>Cordillera</td><td style="background-image:linear-gradient(to right,#d2efeb 8.025250658686918%,transparent 0)">13.463</td><td>2,7%</td><td>10.843</td><td>770</td><td>138</td><td>108</td><td>1.604</td></tr><tr><td>San Pedro</td><td style="background-image:linear-gradient(to right,#d2efeb 7.876822565838887%,transparent 0)">13.214</td><td>2,7%</td><td>10.147</td><td>1.240</td><td>256</td><td>161</td><td>1.410</td></tr><tr><td>Canindeyú</td><td style="background-image:linear-gradient(to right,#d2efeb 6.642902275897423%,transparent 0)">11.144</td><td>2,2%</td><td>8.002</td><td>1.153</td><td>253</td><td>207</td><td>1.529</td></tr><tr><td>Amambay</td><td style="background-image:linear-gradient(to right,#d2efeb 6.346046090201361%,transparent 0)">10.646</td><td>2,1%</td><td>7.645</td><td>886</td><td>233</td><td>178</td><td>1.704</td></tr><tr><td>Guairá</td><td style="background-image:linear-gradient(to right,#d2efeb 6.113568354415289%,transparent 0)">10.256</td><td>2,1%</td><td>8.208</td><td>667</td><td>171</td><td>93</td><td>1.117</td></tr><tr><td>Concepción</td><td style="background-image:linear-gradient(to right,#d2efeb 5.897781327865139%,transparent 0)">9.894</td><td>2,0%</td><td>7.615</td><td>826</td><td>147</td><td>103</td><td>1.203</td></tr><tr><td>Paraguarí</td><td style="background-image:linear-gradient(to right,#d2efeb 4.883820741782806%,transparent 0)">8.193</td><td>1,6%</td><td>6.581</td><td>400</td><td>87</td><td>43</td><td>1.082</td></tr><tr><td>Misiones</td><td style="background-image:linear-gradient(to right,#d2efeb 4.417673076693809%,transparent 0)">7.411</td><td>1,5%</td><td>6.060</td><td>330</td><td>66</td><td>43</td><td>912</td></tr><tr><td>Caazapá</td><td style="background-image:linear-gradient(to right,#d2efeb 2.9149131487022975%,transparent 0)">4.890</td><td>1,0%</td><td>4.025</td><td>291</td><td>62</td><td>28</td><td>484</td></tr><tr><td>Ñeembucú</td><td style="background-image:linear-gradient(to right,#d2efeb 2.8612644404439727%,transparent 0)">4.800</td><td>1,0%</td><td>3.955</td><td>300</td><td>72</td><td>19</td><td>454</td></tr><tr><td>Presidente Hayes</td><td style="background-image:linear-gradient(to right,#d2efeb 2.8165571835620358%,transparent 0)">4.725</td><td>0,9%</td><td>3.610</td><td>300</td><td>70</td><td>51</td><td>694</td></tr><tr><td>Boquerón</td><td style="background-image:linear-gradient(to right,#d2efeb 2.1465444270914054%,transparent 0)">3.601</td><td>0,7%</td><td>2.467</td><td>579</td><td>157</td><td>128</td><td>270</td></tr><tr><td>Alto Paraguay</td><td style="background-image:linear-gradient(to right,#d2efeb 0.22234409089283372%,transparent 0)">373</td><td>0,1%</td><td>268</td><td>35</td><td>6</td><td>3</td><td>61</td></tr></tbody><tfoot><tr><td>Total nacional</td><td style="background-image:linear-gradient(to right,#d2efeb 296.6624542495738%,transparent 0)">497.675</td><td>100,0%</td><td>377.020</td><td>34.282</td><td>8.807</td><td>7.714</td><td>69.852</td></tr></tfoot></table></div><div class="responsive-table" hidden><table class="cruce-table"><thead><tr><th>Sector económico</th><th>Total</th><th>% del país</th><th>Micro</th><th>Pequeña</th><th>Mediana</th><th>Grande</th><th>No reportado</th></tr></thead><tbody><tr><td>Servicios</td><td style="background-image:linear-gradient(to right,#d2efeb 100.0%,transparent 0)">230.117</td><td>46,2%</td><td>182.309</td><td>11.405</td><td>2.712</td><td>2.335</td><td>31.356</td></tr><tr><td>Comercio</td><td style="background-image:linear-gradient(to right,#d2efeb 88.03565142949022%,transparent 0)">202.585</td><td>40,7%</td><td>147.060</td><td>17.535</td><td>4.747</td><td>4.087</td><td>29.156</td></tr><tr><td>Industria</td><td style="background-image:linear-gradient(to right,#d2efeb 28.234767531299294%,transparent 0)">64.973</td><td>13,1%</td><td>47.651</td><td>5.342</td><td>1.348</td><td>1.292</td><td>9.340</td></tr></tbody><tfoot><tr><td>Total nacional</td><td style="background-image:linear-gradient(to right,#d2efeb 216.2704189607895%,transparent 0)">497.675</td><td>100,0%</td><td>377.020</td><td>34.282</td><td>8.807</td><td>7.714</td><td>69.852</td></tr></tfoot></table></div><div class="responsive-table" hidden><table class="cruce-table"><thead><tr><th>Sección económica</th><th>Total</th><th>% del país</th><th>Micro</th><th>Pequeña</th><th>Mediana</th><th>Grande</th><th>No reportado</th></tr></thead><tbody><tr><td>G · Comercio mayorista y minorista y reparación de vehículos y motocicletas</td><td style="background-image:linear-gradient(to right,#d2efeb 100.0%,transparent 0)">202.585</td><td>40,7%</td><td>147.060</td><td>17.535</td><td>4.747</td><td>4.087</td><td>29.156</td></tr><tr><td>M · Actividades profesionales, científicas y técnicas</td><td style="background-image:linear-gradient(to right,#d2efeb 32.969370881358444%,transparent 0)">66.791</td><td>13,4%</td><td>54.529</td><td>3.027</td><td>646</td><td>317</td><td>8.272</td></tr><tr><td>C · Industrias manufactureras</td><td style="background-image:linear-gradient(to right,#d2efeb 18.38635634425056%,transparent 0)">37.248</td><td>7,5%</td><td>27.870</td><td>3.036</td><td>781</td><td>887</td><td>4.674</td></tr><tr><td>H · Transporte y almacenamiento</td><td style="background-image:linear-gradient(to right,#d2efeb 15.275069723819632%,transparent 0)">30.945</td><td>6,2%</td><td>22.049</td><td>2.107</td><td>545</td><td>531</td><td>5.713</td></tr><tr><td>Q · Salud humana y servicios sociales</td><td style="background-image:linear-gradient(to right,#d2efeb 15.00061702495249%,transparent 0)">30.389</td><td>6,1%</td><td>25.943</td><td>609</td><td>108</td><td>100</td><td>3.629</td></tr><tr><td>F · Construcción</td><td style="background-image:linear-gradient(to right,#d2efeb 13.423007626428413%,transparent 0)">27.193</td><td>5,5%</td><td>19.437</td><td>2.260</td><td>549</td><td>385</td><td>4.562</td></tr><tr><td>I · Alojamiento y servicios de comidas</td><td style="background-image:linear-gradient(to right,#d2efeb 11.42878297998371%,transparent 0)">23.153</td><td>4,7%</td><td>18.548</td><td>1.066</td><td>222</td><td>128</td><td>3.189</td></tr><tr><td>S · Otras actividades de servicios</td><td style="background-image:linear-gradient(to right,#d2efeb 10.804353728064763%,transparent 0)">21.888</td><td>4,4%</td><td>18.426</td><td>764</td><td>116</td><td>63</td><td>2.519</td></tr><tr><td>L · Actividades inmobiliarias</td><td style="background-image:linear-gradient(to right,#d2efeb 8.31749635955278%,transparent 0)">16.850</td><td>3,4%</td><td>12.709</td><td>1.257</td><td>336</td><td>276</td><td>2.272</td></tr><tr><td>N · Actividades administrativas y servicios de apoyo</td><td style="background-image:linear-gradient(to right,#d2efeb 5.680084902633462%,transparent 0)">11.507</td><td>2,3%</td><td>8.410</td><td>923</td><td>281</td><td>270</td><td>1.623</td></tr><tr><td>J · Información y comunicación</td><td style="background-image:linear-gradient(to right,#d2efeb 4.876965224473678%,transparent 0)">9.880</td><td>2,0%</td><td>7.420</td><td>546</td><td>140</td><td>149</td><td>1.625</td></tr><tr><td>P · Enseñanza</td><td style="background-image:linear-gradient(to right,#d2efeb 3.398573438309845%,transparent 0)">6.885</td><td>1,4%</td><td>5.387</td><td>336</td><td>100</td><td>142</td><td>920</td></tr><tr><td>R · Arte, entretenimiento y recreación</td><td style="background-image:linear-gradient(to right,#d2efeb 2.9424685934299184%,transparent 0)">5.961</td><td>1,2%</td><td>4.759</td><td>257</td><td>77</td><td>54</td><td>814</td></tr><tr><td>K · Actividades financieras y de seguros</td><td style="background-image:linear-gradient(to right,#d2efeb 1.8723005158328603%,transparent 0)">3.793</td><td>0,8%</td><td>2.451</td><td>382</td><td>121</td><td>284</td><td>555</td></tr><tr><td>E · Agua, alcantarillado, gestión de desechos y saneamiento</td><td style="background-image:linear-gradient(to right,#d2efeb 1.0242614211318706%,transparent 0)">2.075</td><td>0,4%</td><td>1.678</td><td>131</td><td>20</td><td>21</td><td>225</td></tr><tr><td>B · Explotación de minas y canteras</td><td style="background-image:linear-gradient(to right,#d2efeb 0.22805242243996346%,transparent 0)">462</td><td>0,1%</td><td>295</td><td>41</td><td>15</td><td>10</td><td>101</td></tr><tr><td>D · Electricidad, gas, vapor y aire acondicionado</td><td style="background-image:linear-gradient(to right,#d2efeb 0.034553397339388406%,transparent 0)">70</td><td>0,0%</td><td>49</td><td>5</td><td>3</td><td>10</td><td>3</td></tr></tbody><tfoot><tr><td>Total nacional</td><td style="background-image:linear-gradient(to right,#d2efeb 245.6623145840018%,transparent 0)">497.675</td><td>100,0%</td><td>377.020</td><td>34.282</td><td>8.807</td><td>7.714</td><td>69.852</td></tr></tfoot></table></div></div><div class="notes"><details><summary>Cobertura y criterios de clasificación</summary>
+<p>El DIRGE incluye empresas activas con RUC en 2024 en industria, comercio y servicios de todo Paraguay. Se excluyen el sector agropecuario, la administración pública, las organizaciones políticas, sindicales y religiosas y los organismos internacionales.</p>
+<p>El INE clasifica las empresas según los ingresos anuales declarados ante la DNIT. Cuando falta ese dato, utiliza el personal ocupado declarado en el DIRGE.</p>
+<p>Los límites superiores de ingresos son ₲ 646.045.491 para microempresas, ₲ 3.230.227.453 para pequeñas y ₲ 7.752.545.886 para medianas. Las grandes superan ese último valor. Por personal ocupado, los rangos respectivos son de 1 a 10, de 11 a 30, de 31 a 50 y de 51 personas en adelante.</p></details>
+<p><b>Fuente</b> · INE Paraguay, Directorio General de Empresas y Establecimientos 2025, presentación, págs. 4–11. Periodo de referencia 2024. Los porcentajes se calcularon sobre 497.675 empresas activas y se redondearon a un decimal.</p></div></div>
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
-    // animación de barras adicionales (fill)
-    const fills = document.querySelectorAll('.bar-fill-custom, .micro-fill');
-    fills.forEach(f => {
-      const target = f.style.width;
-      f.style.width = '0%';
-      setTimeout(() => { f.style.width = target; }, 150);
-    });
-    // animación sutil de tarjetas
-    const cards = document.querySelectorAll('.kpi-card, .chart-card');
-    cards.forEach((card, idx) => {
-      card.style.opacity = '0';
-      card.style.transform = 'translateY(12px)';
-      setTimeout(() => {
-        card.style.transition = 'all 0.4s ease';
-        card.style.opacity = '1';
-        card.style.transform = 'translateY(0)';
-      }, idx * 60);
-    });
-  });
-</script>
-</body>
-</html>
+const panels=[...document.querySelectorAll('.responsive-table')];
+function showTable(i){panels.forEach((p,k)=>{p.hidden=i!==k;document.querySelectorAll('.controls button')[k].setAttribute('aria-pressed',i===k)})}
+document.querySelector('#csv').onclick=()=>{
+ const t=panels.find(p=>!p.hidden).querySelector('table');
+ const data=[...t.rows].map(r=>[...r.cells].map((c,j)=>j?c.textContent.replaceAll('.',''):c.textContent).join(';')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv;charset=utf-8'}));a.download='DIRGE_2025_'+t.rows[0].cells[0].textContent+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+</script></body></html>
